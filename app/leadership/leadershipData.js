@@ -12,19 +12,19 @@ const leadership = [
     name: "Ruben Marquez",
     role: "President  |  SHPE",
     image: "/headshots/ruben-marquez.jpg",
-    bio: "Computer engineering Junior",
+    bio: "Computer Engineering Junior",
     board: "SHPE",
   },
   {
     name: "Carlos Alvarez",
     role: "Internal Vice President  |  SHPE",
-    image: "/placeholder-user.jpg",
+    image: "/headshots/carlos-alvarez.jpeg",
     bio: "Mechanical Engineering Junior",
     board: "SHPE",
   },
   {
     name: "Juan Rodriguez",
-    role: "Vice President  |  SHPE",
+    role: "External Vice President  |  SHPE",
     image: "/headshots/juan-rodriguez.jpg",
     bio: "Electrical Engineering Junior",
     board: "SHPE",
@@ -36,8 +36,6 @@ const leadership = [
     bio: "Civil Engineering Senior, Spanish Minor",
     board: "SHPE",
   },
-  vacant("Treasurer"),
-
   {
     name: "Jesse Figueroa Reyna",
     role: "Director of Events  |  SHPE",
@@ -45,9 +43,6 @@ const leadership = [
     bio: "Mechanical Engineering Senior",
     board: "SHPE",
   },
-
-  vacant("Co-Director of Events"),
-  vacant("Co-Director of Events"),
   {
     name: "Jocelyn Mendoza",
     role: "Webmaster  |  SHPE",
@@ -55,20 +50,43 @@ const leadership = [
     bio: "Computer Science Senior",
     board: "SHPE",
   },
-
-  vacant("Director", "SHPEtinas"),
-
-{
-  name: "Metzli Gonzalez",
-  role: "Co-Director  |  SHPEtinas",
-  image: "/headshots/metzli-gonzalez.jpeg",
-  bio: "Civil Engineering & General Studio Art Double Major, Chicana/o Studies Minor, Senior",
-  board: "SHPEtinas",
-},
-
+  {
+    name: "Jeffery Camacho-Osorio",
+    role: "Director of Inter Club Councils  |  SHPE",
+    image: "/placeholder-user.jpg",
+    bio: "Mechanical Engineering Senior",
+    board: "SHPE",
+  },
+  {
+    name: "Alexis E.",
+    role: "Director of Funding (Treasurer)  |  SHPE",
+    image: "/placeholder-user.jpg",
+    bio: "Details to be announced",
+    board: "SHPE",
+  },
+  {
+    name: "Melissa",
+    role: "Director of Marketing  |  SHPE",
+    image: "/placeholder-user.jpg",
+    bio: "Details to be announced",
+    board: "SHPE",
+  },
+  vacant("Co-Director of Events"),
+  {
+    name: "Metzli Gonzalez",
+    role: "Director (Co-President)  |  SHPEtinas",
+    image: "/headshots/metzli-gonzalez.jpeg",
+    bio: "Civil Engineering & General Studio Art Double Major, Chicana/o Studies Minor, Senior",
+    board: "SHPEtinas",
+  },
+  {
+    name: "Alexia E.",
+    role: "Co-Director  |  SHPEtinas",
+    image: "/placeholder-user.jpg",
+    bio: "Details to be announced",
+    board: "SHPEtinas",
+  },
+  vacant("Director of Fundraising", "SHPEtinas"),
   vacant("Secretary", "SHPEtinas"),
-  vacant("Treasurer", "SHPEtinas"),
-  vacant("Historian/Public Relations", "SHPEtinas"),
 ];
-
 export default leadership;
