@@ -42,9 +42,9 @@ export default function LeadershipList() {
                     </Badge>
                   </CardHeader>
                   <CardContent>
-                    <CardDescription className="text-gray-600">
-                      {leader.bio}
-                    </CardDescription>
+                  <CardDescription className="text-gray-600 whitespace-pre-line">
+                    {leader.bio}
+                  </CardDescription>
                   </CardContent>
                 </Card>
               </ScrollReveal>
