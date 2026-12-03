@@ -401,18 +401,24 @@ export default function SHPELanding() {
               <ScrollReveal key={index} direction="up" delay={index * 0.1}>
                 <Card className="text-center border-0 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
                   <CardHeader>
-                    <Avatar className="w-52 h-52 mx-auto mb-4 rounded-2xl overflow-hidden transition-transform group-hover:scale-105">
-                      <AvatarImage
-                        src={leader.image}
-                        alt={leader.name}
-                        className={`w-full h-full object-cover object-center ${
-                          leader.name === "Juan Rodriguez" ? "scale-125" : ""
-                        }`}
-                      />
-                      <AvatarFallback className="w-full h-full rounded-2xl bg-gray-100 flex items-center justify-center">
-                        <Users className="w-16 h-16 text-gray-400" />
-                      </AvatarFallback>
-                    </Avatar>
+              <Avatar className="w-52 h-52 mx-auto mb-4 rounded-2xl overflow-hidden transition-transform group-hover:scale-105">
+                <AvatarImage
+                  src={leader.image}
+                  alt={leader.name}
+                  className={`w-full h-full object-cover object-center ${
+                    leader.name === "Carlos Alvarez"
+                      ? "scale-[1.25]"
+                      : leader.name === "Juan Rodriguez"
+                      ? "scale-[1.10]"
+                      : ""
+                  }`}
+                />
+                <AvatarFallback className="rounded-2xl">
+                  {leader.name === "Vacant"
+                    ? "?"
+                    : leader.name.split(" ").map(n => n[0]).join("")}
+                </AvatarFallback>
+              </Avatar>
                     <CardTitle className="text-xl">{leader.name}</CardTitle>
                     <Badge variant="secondary" className="bg-teal-100 text-teal-800">
                       {leader.role}
